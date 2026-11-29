@@ -2,6 +2,18 @@
 
 基于 STM32F103C8 和 Keil5 的平衡车固件实践。项目在平衡车控制框架上接入 ELRS 接收机，使用 CRSF 协议解析遥控通道，并将摇杆输入接入直立、速度、转向三级 PID 控制。
 
+## 项目演示
+
+[![STM32 平衡车与 ELRS 遥控演示](docs/images/video-cover.jpg)](https://www.bilibili.com/video/BV1ud1yzkE67/)
+
+[观看 Bilibili 演示视频](https://www.bilibili.com/video/BV1ud1yzkE67/)（约 2 分钟）
+
+<p>
+  <img src="docs/images/project-photo-1.jpg" width="32%" alt="项目实拍 1">
+  <img src="docs/images/project-photo-2.jpg" width="32%" alt="项目实拍 2">
+  <img src="docs/images/project-photo-3.jpg" width="32%" alt="项目实拍 3">
+</p>
+
 当前主流程使用 `ELRS.c` 中的 CRSF 接收逻辑；`sbus.c` 是保留的另一种接收机解析实验，未包含在工程当前构建路径中。
 
 ## 功能
@@ -82,7 +94,7 @@ elrs/
 - 将 CRSF 帧解析拆成可独立编译的模块，并补充正常帧、坏 CRC、短帧和粘包测试。
 - 把阻塞式串口输出改为环形缓冲区或 DMA，降低主循环等待时间。
 - 增加参数保存、串口波形记录和阶跃响应测试。
-- 补充实物照片、接线图和演示视频。
+- 补充完整接线图、测试波形和自动化测试记录。
 - 为第三方库、教程参考代码和个人新增代码分别标注来源。
 
 ## 参考资料
