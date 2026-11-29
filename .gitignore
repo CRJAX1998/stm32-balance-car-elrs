@@ -1,0 +1,28 @@
+# Keil build artifacts
+Objects/
+Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.htm
+*.dep
+*.lnp
+*.sct
+*.iex
+*.bak
+
+# Keil per-user state
+*.uvguix.*
+*.uvoptx
+
+# Editors and operating system
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+~$*
